@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Jardin d'Abidjan</title>
+    <link rel="stylesheet" href="re.css">
+</head>
+<body>
+
+    <header>
+        <h1>Le Jardin d'Abidjan</h1>
+        <p>Restaurant ivoirien &amp; cuisine internationale</p>
+        <!--menu-->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Notre menu</a>
+            <a href="#restaurant">Le restaurant</a>
+            <a href="#reservation">Réservation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- La photo d'accueil est en fond (voir style.css, section #accueil) -->
+        <section id="accueil">
+            <h2>Bienvenue au Jardin d'Abidjan</h2>
+
+            <p>
+                Découvrez une cuisine savoureuse inspirée des spécialités
+                ivoiriennes et internationales.
+            </p>
+
+            <p>
+                Que vous soyez seul, en famille ou entre amis,
+                notre équipe vous accueille dans une ambiance chaleureuse.
+            </p>
+
+            <a href="#reservation">Réserver une table</a>
+        </section>
+
+        <section id="menu">
+            <h2>Notre menu</h2>
+            <p>Découvrez quelques-uns de nos plats populaires.</p>
+
+            <article>
+                <h3>Spécialités ivoiriennes</h3>
+                <ul>
+                    <li><img src="image/attieke-poisson.jpeg" alt="Attiéké poisson grillé"> Attiéké poisson grillé <span>5 000 FCFA</span></li>
+                    <li><img src="image/placali.jpeg" alt="placali"> Placali <span>2 000 FCFA</span></li>
+                    <li><img src="image/foutou.jpeg" alt="Foutou"> Foutou <span>4 500 FCFA</span></li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Cuisine internationale</h3>
+                <ul>
+                    <li><img src="image/spagheti.jpeg" alt="Spaghetti bolognaise"> Spaghetti bolognaise <span>4 000 FCFA</span></li>
+                    <li><img src="image/frites.jpeg" alt="frites"> Fritte au Poulet <span>5 000 FCFA</span></li>
+                    <li><img src="image/pixa.jpeg" alt="Pizza royale"> Pizza royale <span>6 000 FCFA</span></li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Boissons locales</h3>
+                <ul>
+                    <li><img src="image/bissap.jpeg" alt="jus de bissap">Jus de bissap <span> 1 000 FCFA</span></li>
+                    <li><img src="image/gimgembre.jpeg" alt="jus de gingembre">Jus de gingembre <span>1 000 FCFA</span></li>
+                    <li><img src="image/orange.jpeg" alt="jus de tamarin">Jus d'orange <span>1 000 FCFA</span></li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Boissons internationales</h3>
+                <ul>
+                    <li><img src="image/coca.jpeg" alt="coca Coca-Cola">Coca-Cola <span>1 000 FCFA</span></li>
+                    <li><img src="image/orangina.png" alt="sprite">Sprite <span>1 000 FCFA</span></li>
+                    <li><img src="image/fanta.jpeg" alt="smoothie">Smoothie <span>2 000 FCFA</span></li>
+                </ul>
+            </article>
+
+            <h3>Horaires du restaurant</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jour</th>
+                        <th>Ouverture</th>
+                        <th>Fermeture</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Lundi</td>
+                        <td>10h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>Mardi</td>
+                        <td>10h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>Mercredi</td>
+                        <td>10h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>Jeudi</td>
+                        <td>10h00</td>
+                        <td>23h00</td>
+                    </tr>
+                    <tr>
+                        <td>Vendredi</td>
+                        <td>10h00</td>
+                        <td>00h00</td>
+                    </tr>
+                    <tr>
+                        <td>Samedi</td>
+                        <td>10h00</td>
+                        <td>00h00</td>
+                    </tr>
+                    <tr>
+                        <td>Dimanche</td>
+                        <td>12h00</td>
+                        <td>21h00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="restaurant">
+            <h2>À propos du restaurant</h2>
+
+            <!-- Photo à gauche, texte à droite -->
+            <div class="apropos">
+                <img src="/image/imageaprops .jpeg" alt="Notre restaurant" width="">
+
+                <div>
+                    <p>
+                        Le Jardin d'Abidjan est un restaurant créé pour proposer
+                        une expérience culinaire simple, conviviale et accessible.
+                    </p>
+
+                    <h3>Pourquoi choisir notre restaurant ?</h3>
+
+                    <ol>
+                        <li>Produits frais</li>
+                        <li>Plats préparés sur place</li>
+                        <li>Service rapide</li>
+                        <li>Ambiance familiale</li>
+                        <li>Possibilité de réserver une table</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+
+            <p>
+                Remplissez le formulaire ci-dessous pour effectuer
+                une demande de réservation.
+            </p>
+
+            <form>
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+
+                    <label for="nom">Nom complet :</label>
+                    <input
+                        type="text"
+                        id="nom"
+                        name="nom"
+                        placeholder="Votre nom"
+                        required
+                    >
+
+                    <label for="email">Adresse email :</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="exemple@email.com"
+                        required
+                    >
+
+                    <label for="telephone">Téléphone :</label>
+                    <input
+                        type="tel"
+                        id="telephone"
+                        name="telephone"
+                        placeholder="05 XX XX XX XX"
+                    >
+                </fieldset>
+
+                <fieldset>
+                    <legend>Détails de la réservation</legend>
+
+                    <label for="date">Date :</label>
+                    <input type="date" id="date" name="date">
+
+                    <label for="heure">Heure :</label>
+                    <input type="time" id="heure" name="heure">
+
+                    <label for="personnes">Nombre de personnes :</label>
+                    <select id="personnes" name="personnes">
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="7">7 personnes</option>
+                        <option value="8">8 personnes</option>
+                    </select>
+
+                    <label for="message">Demande particulière :</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="40"
+                        placeholder="Exemple : anniversaire, table près de la fenêtre..."
+                    ></textarea>
+                </fieldset>
+
+                <button type="submit">Confirmer la réservation</button>
+                <button type="reset" class="reset">Effacer</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <address>
+                <p>Cocody, Abidjan, Côte d'Ivoire</p>
+
+                <p>
+                    Téléphone :
+                    <a href="tel:+2250500000000">05 00 00 00 00</a>
+                </p>
+
+                <p>
+                    Email :
+                    <a href="mailto:contact@jardindabidjan.com">
+                        contact@jardindabidjan.com
+                    </a>
+                </p>
+            </address>
+        </section>
+    </main>
+     
+    <footer>
+        <hr>
+        <p>&copy; 2026 Le Jardin d'Abidjan. Tous droits réservés.</p>
+
+        <nav>
+            <a href="#accueil">Retour en haut</a>
+        </nav>
+    </footer>
+
+</body>
+</html>

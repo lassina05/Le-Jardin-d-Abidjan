@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap 2</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <header class="bg-vin py-3 px-3 pt-md-5 pb-md-5 border-bottom border-or">
+        <div class="navbar navbar-expand-md navbar-dark flex-wrap  p-0">
+            <div class="text-md-center flex-grow-1">
+                <h1 class="titre-site text-uppercase  text-or-clair m-0">Le Jardin d'Abidjan</h1>
+        <p class="d-none d-md-block text-uppercase small text-secondary mt-2 mb-4 ">Restaurant ivoirien &amp; cuisine internationale</p>
+            </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav class="collapse navbar-collapse justify-content-center w-100 mt-3 mt-md-0 text-center" id="menu-nav">
+         <div class="navbar-nav">
+            <a href="#accueil" class="nav-link  text-uppercase">Accueil</a>
+            <a href="#menu" class="nav-link  text-uppercase">Notre menu</a>
+            <a href="#restaurant" class="nav-link  text-uppercase" >Le restaurant</a>
+            <a href="#reservation" class="nav-link text-uppercase">Réservation</a>
+             
+            <a href="#contact" class="nav-link dernier  text-uppercase">Contact</a>
+         </div>
+        </nav>
+        </div>
+    </header>
+    <main>
+        <!-- La photo d'accueil est en fond (voir style.css, section #accueil) -->
+        <section id="accueil" class="hero text-white text-center py-5">
+            <div class="container py-5">
+                <h2 class="display-2 mb-4">Bienvenue au Jardin d'Abidjan</h2>
+             <div class="col-lg-7 mx-auto ">
+                <p class="lead ">
+                    Découvrez une cuisine savoureuse inspirée des spécialités
+                    ivoiriennes et internationales.
+                </p>
+    
+                <p class="lead mb-5">
+                    Que vous soyez seul, en famille ou entre amis,
+                    notre équipe vous accueille dans une ambiance chaleureuse.
+                </p>
+             </div>
+
+            <a href="#reservation" class="btn btn-contour p-3">
+                <i class="bi bi-calendar-check me-2"></i>
+                Réserver une table
+            </a>
+            </div>
+        </section>
+
+        <section id="menu" class="bg-white py-5 ">
+            <div class="container">
+                <h2 class="display-6 text-center mb-3 titre-section">Notre menu</h2>
+            <p class="text-center text-secondary mb-4">Découvrez quelques-uns de nos plats populaires.</p>
+
+            <article class="mb-5 ">
+                <h3 class="fs-6 text-uppercase text-or-clair pt-3 border-top border-2 border-or">
+                    <i class="bi bi-fire me-2 h4"></i>
+                    Spécialités ivoiriennes
+                </h3>
+                <div class="row row-cols-2 row-cols-md-3 g-3">
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="images/attieke-poisson.jpeg" alt="Attiéké poisson grillé" class="card-img-top object-fit-cover" height="350px">
+                            </div>
+                            <div class="card-body">
+                                <h4>Attiéké poisson grillé </h4>
+                                <span class="badge rounded-pill badge-or">5 000 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="images/placali.jpeg" alt="placali" class="card-img-top object-fit-cover" height="350px">
+                            </div>
+                            <div class="card-body">
+                                <h4>Placali </h4>
+                                <span class="badge rounded-pill badge-or">2 000 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="images/foutou.jpeg" alt="foutou" class="card-img-top object-fit-cover" height="350px">
+                            </div>
+                            <div class="card-body">
+                                <h4>Foutou</h4>
+                                <span class="badge rounded-pill badge-or">4 500 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+                
+                <article class="mb-5">
+                    <h3 class="fs-6 text-uppercase text-or-clair pt-3 border-top border-2 border-or">
+                        <i class="bi bi-fire me-2 h4"></i>
+                        Cuisine internationale
+                    </h3>
+                    <div class="row row-cols-2 row-cols-md-3 g-3">
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/spagheti.jpeg" alt="Spaghetti bolognaise" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Spaghetti bolognaise</h4>
+                                    <span class="badge rounded-pill badge-or">4 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/frites.jpeg" alt="Fritte au Poulet" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Fritte au Poulet</h4>
+                                    <span class="badge rounded-pill badge-or">5 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/pixa.jpeg" alt="Pizza royale" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Pizza royale</h4>
+                                    <span class="badge rounded-pill badge-or">6 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="mb-5">
+                    <h3 class="fs-6 text-uppercase text-or-clair pt-3 border-top border-2 border-or">
+                        <i class="bi bi-fire me-2 h4"></i>
+                        Boissons locales
+                    </h3>
+                    <div class="row row-cols-2 row-cols-md-3 g-3">
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/bissap.jpeg" alt="Jus de bissap" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Jus de bissap</h4>
+                                    <span class="badge rounded-pill badge-or">1 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/gimgembre.jpeg" alt="Jus de gingembre" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Jus de gingembre</h4>
+                                    <span class="badge rounded-pill badge-or">1 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/orange.jpeg" alt="Jus d'orange" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Jus d'orange</h4>
+                                    <span class="badge rounded-pill badge-or">1 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="mb-5">
+                    <h3 class="fs-6 text-uppercase text-or-clair pt-3 border-top border-2 border-or">
+                        <i class="bi bi-fire me-2 h4"></i>
+                        Boissons internationales
+                    </h3>
+                    <div class="row row-cols-2 row-cols-md-3 g-3">
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/coca.jpeg" alt="Coca-Cola" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Coca-Cola</h4>
+                                    <span class="badge rounded-pill badge-or">1 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/orangina.png" alt="Sprite" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Sprite</h4>
+                                    <span class="badge rounded-pill badge-or">1 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="images/fanta.jpeg" alt="Smoothie" class="card-img-top object-fit-cover" height="350px">
+                                </div>
+                                <div class="card-body">
+                                    <h4>Smoothie</h4>
+                                    <span class="badge rounded-pill badge-or">2 000 FCFA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            <h3 class="text-or-clair text-center mb-4">
+                <i class="bi bi-clock me-2 h4"></i>
+                Horaires du restaurant
+            </h3>
+        <div class="col-lg-10 mx-auto ">  
+            <table class="table table-hover table-or text-center">
+                <thead>
+                    <tr>
+                        <th>Jour</th>
+                        <th>Ouverture</th>
+                        <th>Fermeture</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Lundi</td>
+                        <td>10h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>Mardi</td>
+                        <td>10h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>Mercredi</td>
+                        <td>10h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>Jeudi</td>
+                        <td>10h00</td>
+                        <td>23h00</td>
+                    </tr>
+                    <tr>
+                        <td>Vendredi</td>
+                        <td>10h00</td>
+                        <td>00h00</td>
+                    </tr>
+                    <tr>
+                        <td>Samedi</td>
+                        <td>10h00</td>
+                        <td>00h00</td>
+                    </tr>
+                    <tr>
+                        <td>Dimanche</td>
+                        <td>12h00</td>
+                        <td>21h00</td>
+                    </tr>
+                </tbody>
+            </table>
+          </div>
+        </div>
+    </section>
+
+        <section id="restaurant" class="bg-vin py-5 text-white">
+         <div class="container py-5">
+            <h2 class="text-or-clair display-6 text-center titre-section mb-5">À propos du restaurant</h2>
+
+            <!-- Photo à gauche, texte à droite -->
+            <div class="row g-5">
+                <div class="col-lg-5">
+                  <img src="/images/imageaprops .jpeg" alt="Notre restaurant" class="img-fluid w-100 h-100 object-fit-cover">
+                </div>
+                <div class="col-lg-7">
+                    <p class="fs-5">
+                        Le Jardin d'Abidjan est un restaurant créé pour proposer
+                        une expérience culinaire simple, conviviale et accessible.
+                    </p>
+
+                    <h3 class="text-or-clair h3">Pourquoi choisir notre restaurant ?</h3>
+
+                    <ol class="list-group list-group-numbered list-group-flush ">
+                        <li class="list-group-item bg-transparent text-white">Produits frais</li>
+                        <li class="list-group-item bg-transparent text-white">Plats préparés sur place</li>
+                        <li class="list-group-item bg-transparent text-white">Service rapide</li>
+                        <li class="list-group-item bg-transparent text-white">Ambiance familiale</li>
+                        <li class="list-group-item bg-transparent text-white">Possibilité de réserver une table</li>
+                    </ol>
+                </div>
+            </div>
+         </div>
+        </section>
+
+        <section id="reservation" class="py-5">
+          <div class="container">
+            <h2 class="text-or-clair display-6 text-center titre-section mb-3">Réserver une table</h2>
+
+            <p class="text-center text-secondary mb-5">
+                Remplissez le formulaire ci-dessous pour effectuer
+                une demande de réservation.
+            </p>
+         <div class="col-lg-8 mx-auto">
+            <form>
+                <fieldset class="bg-white border border-or p-4 mb-4 shadow-sm">
+                    <legend class="mb-3 fs-3">Informations personnelles</legend>
+
+                     <div class="row g-3">
+
+                        <div class="col-12">
+                            <label for="nom" class="form-label">Nom complet :</label>
+                            <input class="form-control"
+                                type="text"
+                                id="nom"
+                                name="nom"
+                                placeholder="Votre nom"
+                                required
+                            >
+                        </div>
+                        
+                        <div class=" col-md-6">
+                            <label for="email" class="form-label">Adresse email :</label>
+                            <input class="form-control"
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="exemple@email.com"
+                                required
+                            >
+                        </div>
+                        <div class="col-md-6">
+                            <label for="telephone" class="form-label">Téléphone :</label>
+                            <input class="form-control"
+                                type="tel"
+                                id="telephone"
+                                name="telephone"
+                                placeholder="05 XX XX XX XX"
+                            >
+
+                        </div>
+
+                         
+                     </div>
+                </fieldset>
+
+                <fieldset class="bg-white border border-or p-4 mb-4 shadow-sm">
+                    <legend class="fs-3 mb-3">Détails de la réservation</legend>
+                <div class="row g-3">
+                 <div class="col-md-4">
+                    <label for="date" class="form-label">Date :</label>
+                    <input type="date" id="date" name="date" class="form-control">
+                 </div>
+
+                 <div class="col-md-4">
+                    <label for="heure" class="form-label">Heure :</label>
+                    <input type="time" id="heure" name="heure" class="form-control">
+                </div>
+                
+                <div class="col-md-4">
+                
+                    <label for="personnes" class="form-label">Nombre de personnes :</label>
+                    <select id="personnes" name="personnes" class="form-select">
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="7">7 personnes</option>
+                        <option value="8">8 personnes</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <label for="message" class="form-label">Demande particulière :</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="40"
+                        placeholder="Exemple : anniversaire, table près de la fenêtre..."
+                    class="form-control"></textarea>
+                </div>
+                </div>
+                </fieldset>
+
+                <button type="submit" class="btn btn-r  p-3 rounded-2">Confirmer la réservation</button>
+                <button type="reset" class="btn btn-outline-secondary p-3">Effacer</button>
+            </form>
+         </div>
+        </section>
+
+        <section id="contact" class="bg-vin py-5 text-white ">
+            <div class="container">
+            <h2 class="text-or-clair display-6 text-center titre-section mb-5">Contact</h2>
+          <div class="row g-3 align-items-center">
+             <div class="col-md-6 ">
+            <address class="text-center p-5  text-black shadow border-white bg-white border">
+                <p class="pt-5">
+                    <i class="bi bi-geo-alt-fill text-or-clair h4 me-2"></i>
+                    Cocody, Abidjan, Côte d'Ivoire
+                </p>
+
+                <p >
+                    <i class="bi bi-telephone-fill text-or-clair h4 me-2"></i>
+                    Téléphone :
+                    <a href="tel:+2250500000000" class="text-or-clair">05 00 00 00 00</a>
+                </p>
+
+                <p>
+                    <i class="bi bi-envelope-fill text-or-clair h4 me-2"></i>
+                    Email :
+                    <a href="mailto:contact@jardindabidjan.com" class="text-or-clair">
+                        contact@jardindabidjan.com
+                    </a>
+                </p>
+        <div class="d-flex justify-content-center gap-4 pb-5">
+            <a href="#" aria-label="facebook"><i class="bi bi-facebook h2 text-or-clair"></i></a>
+            <a href="#" aria-label="ftiktok"><i class="bi bi-tiktok h2 text-or-clair"></i></a>
+            <a href="#" aria-label="instagram"><i class="bi bi-instagram h2 text-or-clair"></i></a>
+            <a href="#" aria-label="whatsapp"><i class="bi bi-whatsapp h2  text-or-clair"></i></a>
+        </div>
+            </address>
+        </div>
+          <div class="col-md-6">
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16971.337428131974!2d-4.095282611523145!3d5.348312348001679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1c0455eb316d9%3A0xe1d0f8f84f9913c6!2sPharmacie%20SANDRINA!5e0!3m2!1sfr!2sci!4v1793901622181!5m2!1sfr!2sci" 
+                  allowfullscreen="" height="530" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+        </div>
+    </div>
+        </section>
+    </main>
+
+    <footer class="py-5 bg-vin mb-0 border-top border-or text-center">
+
+        <div class="col-12">
+            <h5 class="text-or-clair mb-4  fs-2">LE JARDIN D'ABIDJAN</h5>
+            <p class="text-white col-md-6 mx-auto mb-4">est un restaurant chaleureux et élégant qui vous invite à découvrir une cuisine savoureuse dans un cadre agréable et convivial. Profitez de délicieux repas, de spécialités variées et d'un service attentionné pour partager des moments inoubliables en famille, entre amis ou 
+                en amoureux.
+
+            </p>
+           </div>
+        <div class="row g-3">
+
+            <div class="col-6">
+                <p class="lead ms-3  text-white fs-4">Navigation</p>
+                <div class="ms-3 navbar-nav gap-3  ">
+                  <a href="#accueil" class="text-or-clair text-decoration-none  fs-5">Accueil</a>
+                  <a href="#menu" class="text-or-clair fs-5  text-decoration-none"> Menu</a>
+                  <a href="#about" class="text-or-clair fs-5 text-decoration-none">Á propos</a>
+                  <a href="#reservation" class="text-or-clair fs-5 text-decoration-none">Réservation</a>
+                  <a href="#contact" class="text-or-clair fs-5 text-decoration-none">Contact</a>
+                </div>
+            </div>
+
+            <div class="col-6 ">
+                <p class="lead text-white ms-3 fs-4">Nos Services</p>
+                <div class="ms-3">
+                    <p class="text-or-clair fs-5">Sur place</p>
+                    <p class="text-or-clair fs-5">Livraison</p>
+                    <p class="text-or-clair fs-5">Le Restaurant</p>
+                    <p class="text-or-clair fs-5">Réservation</p>
+                    <p class="text-or-clair fs-5">Événements</p>
+                  </div>
+            </div>
+
+        </div>
+        <div class=" border-top border-or mt-5 ">
+            <p class="text-white mt-3 mb-3 ">&copy;2026 LE JARDIN D'ABIDJAN - Tout droits réserver</p>
+            <a href="#accueil" class="btn btn-r text-white  p-3 rounded-2">Retour en Haut</a>
+        </div>
+    </footer>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+</body>
+</html>
+    

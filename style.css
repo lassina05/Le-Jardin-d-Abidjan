@@ -1,0 +1,107 @@
+/* Variables */
+:root {
+    --vin: #2a0f14;
+    --creme: #faf6ef;
+    --beige: #efe6d6;
+    --or: #b8914a;
+    --or-clair: #d4b06a;
+    --gris: #7a7165;
+    --titre: Georgia, "Times New Roman", serif;
+  }
+  
+  /* Base */
+  body { background: var(--creme); color: #2d2822; }
+  h1, h2, h3, legend { font-family: var(--titre); font-weight: 400; }
+
+.bg-vin{
+    background-color: var(--vin);
+}
+.border-or{
+    border-color: var(--or) !important;
+}
+
+.text-or-clair{
+    color: var(--or-clair);
+}
+.titre-site {
+    font-size: 1.15rem;
+}
+
+ .nav-link{
+    color: white;
+    letter-spacing: 2px;
+    font-size: 13px;
+    padding: 12px 0;
+}
+.nav-link:hover{
+    color: var(--or);
+}
+.navbar-nav{
+    margin-bottom: -.9rem;
+}
+
+@media (max-width: 767.98px){
+    .nav-link{
+        border-bottom: 1px solid var(--or-clair);
+    }
+    .dernier{
+        border-bottom: none;
+
+    }
+}
+
+@media (min-width: 760px){
+    .titre-site{
+        font-size: 3rem;
+    }
+}
+
+.hero{
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), 
+    url("images/hero.jpg")  center/cover ;
+    min-height:650px ;
+}
+
+.btn-contour{
+   color: var(--or-clair);
+   text-transform: uppercase;
+   letter-spacing: 2px;
+   border-radius: 0;
+   border: 1px solid var(--or-clair);
+}
+
+.btn-contour:hover{
+       background-color: var(--or-clair);
+       color: var(--vin);
+}
+.titre-section::after{
+     content: " ";
+     display: block;
+     width: 60px;
+     height: 2px;
+     background-color: var(--or);
+     margin: 16px auto 0;
+}
+.badge-or{
+   background-color: var(--or);
+   font-size: 15px;
+}
+
+.table-or th {
+    background-color: var(--or) !important;
+    color: white;
+}
+
+.btn-r {
+   color: white;
+   text-transform: uppercase;
+   letter-spacing: 2px;
+   border-radius: 0;
+   border: 1px solid var(--or-clair);
+   background-color: var(--or-clair);
+}
+.btn-r:hover{
+    background-color: transparent;
+    border: 1px solid var(--or-clair);
+    color: black;
+}
